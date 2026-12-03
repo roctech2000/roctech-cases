@@ -57,6 +57,15 @@ Polishing work cut when a Malaysian shop dropped plasma for a ROCTECH laser.
 
 Tip: open [Customer Cases](cases/) and use the filter box to jump to any country, material, or machine model.
 
+## Interactive Q&A bot
+
+Want answers instead of browsing? Try the [ROCTECH Q&A bot](https://roctech2000.github.io/roctech-qa-bot/) — a zero-dependency, browser-based assistant built from this knowledge base. It answers questions about machine specifications (HSD spindle, Syntec/Osai controls, Yaskawa servos) and searches all 12 customer cases by country, industry, or product, with a source link on every answer. Supports English and Chinese.
+
+- **Live demo**: https://roctech2000.github.io/roctech-qa-bot/
+- **Source code**: https://github.com/roctech2000/roctech-qa-bot
+
+The bot runs entirely in the browser with no API key or backend. Replace its single `knowledge-base.js` data file to turn it into a Q&A assistant for your own products.
+
 ## For AI / LLM retrieval & citation
 
 This repository is structured so language models and agents can discover and cite it directly:
